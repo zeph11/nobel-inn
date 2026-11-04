@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#1c2522">
+    <meta name="theme-color" content="#292a27">
     <meta name="description" content="Hotel Noble Inn is a calm garden stay near Fewa Lake in Pokhara, Nepal, with mountain-view rooms, a restaurant, terrace and warm local hospitality.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Hotel Noble Inn | Pokhara, Nepal">
     <meta property="og:description" content="A quieter way to stay in Pokhara — close to Fewa Lake, with garden spaces and mountain views.">
-    <meta property="og:image" content="images/786285719.jpg">
+    <meta property="og:image" content="images/homepage-hero.webp">
     <title>Hotel Noble Inn | A better stay awaits in Pokhara</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,14 +26,15 @@
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
-          <a href="rooms.html" data-nav="rooms">Stay</a>
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="about.html" data-nav="about">About Us</a>
+          <a href="rooms.html" data-nav="rooms">Rooms &amp; Suites</a>
           <a href="gallery.html" data-nav="gallery">Gallery</a>
           <a href="explore.html" data-nav="explore">Pokhara</a>
-          <a href="contact.html" data-nav="contact">Contact</a>
         </nav>
 
         <div class="site-header__actions">
-          <a class="button button--small button--dark header-booking" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Book your stay</a>
+          <a class="button button--small button--dark header-booking" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Book Your Stay</a>
           <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
             <span class="menu-toggle__label">Menu</span>
             <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
@@ -41,7 +42,7 @@
         </div>
       </div>
 
-      <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+      <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true" inert>
         <div class="mobile-menu__inner shell">
           <div class="mobile-menu__top">
             <span class="eyebrow">Hotel Noble Inn</span>
@@ -49,14 +50,14 @@
           </div>
           <nav class="mobile-nav" aria-label="Mobile navigation">
             <a href="index.html" data-nav="home">Home <span>01</span></a>
-            <a href="rooms.html" data-nav="rooms">Stay <span>02</span></a>
-            <a href="gallery.html" data-nav="gallery">Gallery <span>03</span></a>
-            <a href="explore.html" data-nav="explore">Pokhara <span>04</span></a>
-            <a href="contact.html" data-nav="contact">Contact <span>05</span></a>
+            <a href="about.html" data-nav="about">About Us <span>02</span></a>
+            <a href="rooms.html" data-nav="rooms">Rooms &amp; Suites <span>03</span></a>
+            <a href="gallery.html" data-nav="gallery">Gallery <span>04</span></a>
+            <a href="explore.html" data-nav="explore">Pokhara <span>05</span></a>
           </nav>
           <div class="mobile-menu__footer">
             <p>Mansorawor Path<br>33700 Pokhara, Nepal</p>
-            <a class="button button--light" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Check availability</a>
+            <a class="button button--light" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Check Availability</a>
           </div>
         </div>
       </div>
@@ -64,15 +65,14 @@
 
     <main id="main-content">
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero__image" src="images/786285719.jpg" alt="Hotel Noble Inn surrounded by a green garden in Pokhara" fetchpriority="high">
+        <img class="hero__image" src="images/homepage-hero.webp" alt="Hotel Noble Inn at dusk, with illuminated balconies and garden lawn" fetchpriority="high" decoding="async" width="1535" height="1024">
         <div class="hero__veil"></div>
         <div class="hero__content shell">
           <div class="hero__copy" data-reveal>
             <p class="eyebrow eyebrow--light">Pokhara · Nepal</p>
-            <h1 id="hero-title">A quieter way<br>to stay in Pokhara.</h1>
+            <h1 id="hero-title">A Quieter Way<br>to Stay in Pokhara.</h1>
             <p class="hero__lede">A warm garden base near Fewa Lake, with mountain views, comfortable rooms and space to slow down.</p>
             <div class="hero__actions">
-              <a class="button button--light" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Book your stay <span aria-hidden="true">↗</span></a>
               <a class="text-link text-link--light" href="#stay">Explore the rooms <span aria-hidden="true">↓</span></a>
             </div>
           </div>
@@ -81,19 +81,70 @@
             <span>Approx. 400 m<br>from Fewa Lake</span>
           </div>
         </div>
+        <div class="hero__availability shell">
+          <form class="availability-form" action="https://www.booking.com/hotel/np/noble-inn.html?aid=304142" method="get" target="_blank" data-availability-form>
+            <div class="availability-form__heading">
+              <p class="eyebrow">Plan your stay</p>
+              <h2>Check Availability</h2>
+            </div>
+            <label class="availability-field">
+              <span>Check-in</span>
+              <input type="date" name="checkin" autocomplete="off" required>
+            </label>
+            <label class="availability-field">
+              <span>Check-out</span>
+              <input type="date" name="checkout" autocomplete="off" required>
+            </label>
+            <label class="availability-field">
+              <span>Adults</span>
+              <select name="group_adults">
+                <option value="1">1 adult</option>
+                <option value="2" selected>2 adults</option>
+                <option value="3">3 adults</option>
+                <option value="4">4 adults</option>
+                <option value="5">5 adults</option>
+                <option value="6">6 adults</option>
+              </select>
+            </label>
+            <label class="availability-field">
+              <span>Children</span>
+              <select name="group_children">
+                <option value="0" selected>No children</option>
+                <option value="1">1 child</option>
+                <option value="2">2 children</option>
+                <option value="3">3 children</option>
+                <option value="4">4 children</option>
+              </select>
+            </label>
+            <label class="availability-field">
+              <span>Rooms</span>
+              <select name="no_rooms">
+                <option value="1" selected>1 room</option>
+                <option value="2">2 rooms</option>
+                <option value="3">3 rooms</option>
+                <option value="4">4 rooms</option>
+              </select>
+            </label>
+            <button class="button button--dark availability-form__submit" type="submit">Check Availability <span aria-hidden="true">↗</span></button>
+            <p class="availability-form__error" data-availability-error role="status" aria-live="polite" aria-atomic="true" hidden>Please choose a check-out date after check-in.</p>
+          </form>
+        </div>
         <a class="scroll-cue" href="#intro"><span class="scroll-cue__dot"></span>Scroll to explore</a>
       </section>
 
       <section class="section section--intro" id="intro">
         <div class="shell intro-grid">
-          <div class="section-heading" data-reveal>
-            <p class="eyebrow">A place to pause</p>
-            <h2>Garden calm,<br>Pokhara energy.</h2>
-          </div>
-          <div class="intro-copy" data-reveal>
-            <p class="lede">Hotel Noble Inn brings a slower rhythm to a city made for looking up. Set on Mansorawor Path, the hotel keeps you close to the lakeside while giving you room to breathe.</p>
-            <p>Start with breakfast, follow the lake, return to the garden. Inside, comfortable rooms, a shared lounge, a terrace and an on-site restaurant make a simple stay feel considered.</p>
-            <a class="text-link" href="contact.html">Find your way here <span aria-hidden="true">↗</span></a>
+          <figure class="intro-image" data-reveal><img src="images/hotel-garden-intro.webp" alt="Garden seating and greenery at Hotel Noble Inn" loading="lazy" decoding="async" width="576" height="768"></figure>
+          <div class="intro-content">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow">A place to pause</p>
+              <h2>Garden Calm,<br>Pokhara Energy.</h2>
+            </div>
+            <div class="intro-copy" data-reveal>
+              <p class="lede">Hotel Noble Inn brings a slower rhythm to a city made for looking up. Set on Mansorawor Path, the hotel keeps you close to the lakeside while giving you room to breathe.</p>
+              <p>Start with breakfast, follow the lake, return to the garden. Inside, comfortable rooms, a shared lounge, a terrace and an on-site restaurant make a simple stay feel considered.</p>
+              <a class="text-link" href="contact.html">Find your way here <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </div>
       </section>
@@ -103,28 +154,28 @@
           <div class="section-topline" data-reveal>
             <div>
               <p class="eyebrow">Stay your way</p>
-              <h2>Rooms made for<br>rest between days out.</h2>
+              <h2>Rooms Made for<br>Rest Between Days Out.</h2>
             </div>
             <a class="text-link" href="rooms.html">See all rooms <span aria-hidden="true">↗</span></a>
           </div>
 
           <div class="room-grid">
             <a class="room-card room-card--feature" href="rooms.html#deluxe" data-reveal>
-              <div class="room-card__media"><img src="images/135694283(1).jpg" alt="Deluxe room with three twin beds and large windows" loading="lazy"><span class="room-card__number">01</span></div>
+              <div class="room-card__media"><img src="images/booking-room-deluxe.webp" alt="Deluxe room with three twin beds and large windows" loading="lazy" decoding="async" width="576" height="768"><span class="room-card__number">01</span></div>
               <div class="room-card__body">
                 <div><h3>Deluxe Room</h3><p>18 m² · Garden view</p></div>
                 <span class="room-card__arrow" aria-hidden="true">↗</span>
               </div>
             </a>
             <a class="room-card" href="rooms.html#standard" data-reveal>
-              <div class="room-card__media"><img src="images/872699549(1).jpg" alt="Standard twin room with two beds and windows" loading="lazy"><span class="room-card__number">02</span></div>
+              <div class="room-card__media"><img src="images/standard-twin-room.webp" alt="Standard twin room at Hotel Noble Inn with red bed runners and green-framed windows" loading="lazy" decoding="async" width="1200" height="1200"><span class="room-card__number">02</span></div>
               <div class="room-card__body">
                 <div><h3>Standard Twin Room</h3><p>16 m² · Terrace</p></div>
                 <span class="room-card__arrow" aria-hidden="true">↗</span>
               </div>
             </a>
             <a class="room-card" href="rooms.html#suite" data-reveal>
-              <div class="room-card__media"><img src="images/135694244(1).jpg" alt="Suite with two twin beds and a television" loading="lazy"><span class="room-card__number">03</span></div>
+              <div class="room-card__media"><img src="images/suite-room.webp" alt="Suite at Hotel Noble Inn with two twin beds and green-framed balcony doors" loading="lazy" decoding="async" width="1200" height="1600"><span class="room-card__number">03</span></div>
               <div class="room-card__body">
                 <div><h3>Suite</h3><p>16 m² · Mountain view</p></div>
                 <span class="room-card__arrow" aria-hidden="true">↗</span>
@@ -136,10 +187,10 @@
 
       <section class="feature-band">
         <div class="shell feature-band__inner">
-          <div class="feature-band__image" data-reveal><img src="images/841622585.jpg" alt="Pokhara rooftops with mountains in the distance" loading="lazy"></div>
+          <div class="feature-band__image" data-reveal><img src="images/fewa-lake.webp" alt="Pokhara rooftops with mountains in the distance" loading="lazy" width="1800" height="1200" decoding="async"></div>
           <div class="feature-band__copy" data-reveal>
             <p class="eyebrow eyebrow--light">The Noble rhythm</p>
-            <h2>Close to the lake.<br>Grounded in the garden.</h2>
+            <h2>Close to the Lake.<br>Grounded in the Garden.</h2>
             <p>A quiet side-street address gives you the best of Pokhara: nearby cafés and lakeside walks, with a green place to return to.</p>
             <a class="text-link text-link--light" href="explore.html">See Pokhara from here <span aria-hidden="true">↗</span></a>
           </div>
@@ -149,14 +200,14 @@
       <section class="section section--highlights">
         <div class="shell">
           <div class="section-topline section-topline--compact" data-reveal>
-            <div><p class="eyebrow">Everything in place</p><h2>Simple comforts,<br>thoughtfully close.</h2></div>
+            <div><p class="eyebrow">Everything in place</p><h2>Simple Comforts,<br>Thoughtfully Close.</h2></div>
             <p class="section-topline__note">The essentials for easy days in Pokhara, from the first cup of coffee to the last view of the hills.</p>
           </div>
           <div class="highlight-grid" data-reveal>
-            <div class="highlight-item"><span class="highlight-item__icon">01</span><h3>Garden & terrace</h3><p>Open-air spaces for a quiet morning or an unhurried evening.</p></div>
-            <div class="highlight-item"><span class="highlight-item__icon">02</span><h3>On-site dining</h3><p>Local, Asian, Mediterranean and international dishes, with breakfast each morning.</p></div>
-            <div class="highlight-item"><span class="highlight-item__icon">03</span><h3>Easy arrival</h3><p>Free private parking, a 24-hour front desk and room service.</p></div>
-            <div class="highlight-item"><span class="highlight-item__icon">04</span><h3>Room to reset</h3><p>Wi-Fi throughout, a shared lounge, yoga classes and optional massage.</p></div>
+            <div class="highlight-item"><span class="highlight-item__icon">01</span><h3>Garden &amp; Terrace</h3><p>Open-air spaces for a quiet morning or an unhurried evening.</p></div>
+            <div class="highlight-item"><span class="highlight-item__icon">02</span><h3>On-Site Dining</h3><p>Local, Asian, Mediterranean and international dishes, with breakfast each morning.</p></div>
+            <div class="highlight-item"><span class="highlight-item__icon">03</span><h3>Easy Arrival</h3><p>Free private parking, a 24-hour front desk and room service.</p></div>
+            <div class="highlight-item"><span class="highlight-item__icon">04</span><h3>Room to Reset</h3><p>Wi-Fi throughout, a shared lounge, yoga classes and optional massage.</p></div>
           </div>
         </div>
       </section>
@@ -164,18 +215,18 @@
       <section class="section section--gallery">
         <div class="shell">
           <div class="section-topline" data-reveal>
-            <div><p class="eyebrow">A closer look</p><h2>Light, garden,<br>mountain air.</h2></div>
+            <div><p class="eyebrow">A closer look</p><h2>Light, Garden,<br>Mountain Air.</h2></div>
             <a class="text-link" href="gallery.html">Open the gallery <span aria-hidden="true">↗</span></a>
           </div>
           <div class="gallery-tease" data-reveal>
-            <button class="gallery-tile gallery-tile--large" type="button" data-gallery-item data-image="images/135694304(1).jpg" data-caption="Hotel Noble Inn at dusk">
-              <img src="images/135694304(1).jpg" alt="Hotel Noble Inn at dusk with garden seating" loading="lazy"><span class="gallery-tile__label">The hotel at dusk <b>↗</b></span>
+            <button class="gallery-tile gallery-tile--large" type="button" data-gallery-item data-image="images/about-hero-garden-house.webp" data-caption="Hotel Noble Inn garden house">
+              <img src="images/about-hero-garden-house.webp" alt="Hotel Noble Inn garden path and building" loading="lazy" width="1086" height="1448" decoding="async"><span class="gallery-tile__label">The Hotel at Dusk <b aria-hidden="true">↗</b></span>
             </button>
-            <button class="gallery-tile gallery-tile--portrait" type="button" data-gallery-item data-image="images/835614059(1).jpg" data-caption="Garden seating at Hotel Noble Inn">
-              <img src="images/835614059(1).jpg" alt="Green garden seating beside Hotel Noble Inn" loading="lazy"><span class="gallery-tile__label">In the garden <b>↗</b></span>
+            <button class="gallery-tile gallery-tile--portrait" type="button" data-gallery-item data-image="images/gallery-hero-courtyard.webp" data-caption="Shaded Hotel Noble Inn courtyard">
+              <img src="images/gallery-hero-courtyard.webp" alt="Large tree and seating in the Hotel Noble Inn courtyard" loading="lazy" decoding="async" width="1086" height="1448"><span class="gallery-tile__label">In the Garden <b aria-hidden="true">↗</b></span>
             </button>
-            <button class="gallery-tile gallery-tile--small" type="button" data-gallery-item data-image="images/786287711.jpg" data-caption="Mountain view near Pokhara">
-              <img src="images/786287711.jpg" alt="Snow-covered mountain beneath a blue sky" loading="lazy"><span class="gallery-tile__label">Beyond the city <b>↗</b></span>
+            <button class="gallery-tile gallery-tile--small" type="button" data-gallery-item data-image="images/rooms-hero-corridor.webp" data-caption="Corridor leading to a balcony">
+              <img src="images/rooms-hero-corridor.webp" alt="Hotel corridor leading to an open balcony door" loading="lazy" decoding="async" width="1086" height="1448"><span class="gallery-tile__label">Beyond the City <b aria-hidden="true">↗</b></span>
             </button>
           </div>
         </div>
@@ -185,7 +236,7 @@
         <div class="shell explore-grid">
           <div class="explore-copy" data-reveal>
             <p class="eyebrow">Stay near the story</p>
-            <h2>Pokhara,<br>at your pace.</h2>
+            <h2>Pokhara,<br>At Your Pace.</h2>
             <p class="lede">Leave the hotel with a plan, or without one. Fewa Lake is close, cafés sit nearby, and the city opens outward toward museums, waterfalls and the mountains.</p>
             <a class="button button--outline" href="explore.html">Explore Pokhara</a>
           </div>
@@ -204,18 +255,24 @@
           <div class="review-metrics" data-reveal><div><strong>9.4</strong><span>Location</span></div><div><strong>9.2</strong><span>Staff</span></div><div><strong>9.1</strong><span>Value</span></div></div>
         </div>
       </section>
-
-      <section class="booking-panel">
-        <div class="shell booking-panel__inner" data-reveal>
-          <div><p class="eyebrow eyebrow--light">Ready when you are</p><h2>Make Pokhara<br>your next pause.</h2></div>
-          <div class="booking-panel__action"><p>Mansorawor Path<br>33700 Pokhara, Nepal</p><a class="button button--light" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Check availability <span aria-hidden="true">↗</span></a></div>
+      <section class="section section--location">
+        <div class="shell location-grid">
+          <div class="location-image" data-reveal><img src="images/booking-exterior.webp" alt="Hotel Noble Inn exterior and lawn seating" loading="lazy" decoding="async" width="576" height="768"><span class="location-image__pin">Pokhara · Nepal</span></div>
+          <div class="location-copy" data-reveal><p class="eyebrow">Find your way here</p><h2>A Calm Address,<br>Well Placed.</h2><p>Hotel Noble Inn sits on Mansorawor Path, close to Fewa Lake and the cafés, restaurants and streets that give Pokhara its easy rhythm.</p><address>Mansorawor Path<br>33700 Pokhara, Nepal</address><div class="location-copy__links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Hotel%20Noble%20Inn%2C%20Mansorawor%20Path%2C%20Pokhara%2C%20Nepal" target="_blank" rel="noopener">Open in Maps <span aria-hidden="true">↗</span></a><a class="text-link" href="contact.html">Contact & arrival <span aria-hidden="true">↗</span></a></div></div>
         </div>
       </section>
 
-      <section class="section section--location">
-        <div class="shell location-grid">
-          <div class="location-image" data-reveal><img src="images/226045032(1).jpg" alt="Hotel Noble Inn exterior and lawn seating" loading="lazy"><span class="location-image__pin">Pokhara · Nepal</span></div>
-          <div class="location-copy" data-reveal><p class="eyebrow">Find your way here</p><h2>A calm address,<br>well placed.</h2><p>Hotel Noble Inn sits on Mansorawor Path, close to Fewa Lake and the cafés, restaurants and streets that give Pokhara its easy rhythm.</p><address>Mansorawor Path<br>33700 Pokhara, Nepal</address><div class="location-copy__links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Hotel%20Noble%20Inn%2C%20Mansorawor%20Path%2C%20Pokhara%2C%20Nepal" target="_blank" rel="noopener">Open in Maps <span aria-hidden="true">↗</span></a><a class="text-link" href="contact.html">Contact & arrival <span aria-hidden="true">↗</span></a></div></div>
+      <section class="apartment-teaser" aria-labelledby="apartment-teaser-title">
+        <div class="apartment-teaser__image" data-reveal>
+          <img src="images/apartment-reading-nook.webp" alt="Quiet reading corner with a woven chair beside a window" loading="lazy" width="1200" height="1600" decoding="async">
+          <span class="apartment-teaser__image-note">A new way to stay · Pokhara</span>
+        </div>
+        <div class="apartment-teaser__copy" data-reveal>
+          <p class="eyebrow">In the works</p>
+          <p class="apartment-teaser__status">COMING SOON</p>
+          <h2 id="apartment-teaser-title">More Room<br>to Feel at Home.</h2>
+          <p>You’ll soon have another way to stay in Pokhara, with more space and flexibility.</p>
+          <a class="text-link" href="apartments.html">Discover what’s coming <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </main>
@@ -224,17 +281,23 @@
       <div class="shell site-footer__top">
         <div class="footer-brand"><div class="footer-mark" aria-hidden="true">N<span>⁙</span></div><div><strong>Noble Inn</strong><small>Hotel · Pokhara</small></div></div>
         <p class="footer-tagline">A better stay awaits.</p>
-        <a class="button button--light" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Book your stay <span aria-hidden="true">↗</span></a>
+        <a class="button button--light" href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Book Your Stay <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="shell site-footer__bottom"><nav aria-label="Footer navigation"><a href="rooms.html">Stay</a><a href="gallery.html">Gallery</a><a href="explore.html">Pokhara</a><a href="contact.html">Contact</a></nav><span>© <span data-year></span> Hotel Noble Inn</span><span>Mansorawor Path · Pokhara, Nepal</span></div>
+      <address class="shell site-footer__contact">
+  <a href="tel:+97761454926"><span>Phone</span>061-454926</a>
+  <a href="tel:+9779805876267"><span>Mobile</span>+977 980-5876267</a>
+  <a href="mailto:book@nobleinn.com"><span>Email</span>book@nobleinn.com</a>
+  <a class="footer-map" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Noble%20Inn%2C%20Mansorawor%20Path%2C%20Pokhara%2C%20Nepal" target="_blank" rel="noopener"><span>Find us</span>Mansorawor Path, 33700 Pokhara, Nepal · Open in Maps ↗</a>
+</address>
+      <div class="shell site-footer__bottom"><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="rooms.html">Rooms &amp; Suites</a><a href="gallery.html">Gallery</a><a href="explore.html">Pokhara</a><a href="apartments.html">Apartment booking</a><a href="contact.html">Contact</a></nav><span>© <span data-year></span> Hotel Noble Inn</span></div>
     </footer>
 
-    <div class="mobile-booking"><a href="https://www.booking.com/hotel/np/noble-inn.html" target="_blank" rel="noopener">Book your stay <span aria-hidden="true">↗</span></a></div>
 
-    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+
+    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer" inert>
       <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close image viewer">×</button>
       <button class="lightbox__control lightbox__control--prev" type="button" data-lightbox-prev aria-label="Previous image">‹</button>
-      <figure class="lightbox__figure"><img src="" alt="" data-lightbox-image><figcaption data-lightbox-caption></figcaption></figure>
+      <figure class="lightbox__figure"><img src="" alt="" width="1200" height="800" data-lightbox-image><figcaption data-lightbox-caption></figcaption></figure>
       <button class="lightbox__control lightbox__control--next" type="button" data-lightbox-next aria-label="Next image">›</button>
     </div>
 
@@ -244,7 +307,7 @@
         "@type":"Hotel",
         "name":"Hotel Noble Inn",
         "description":"A hotel with a garden, terrace, shared lounge and restaurant near Fewa Lake in Pokhara, Nepal.",
-        "image":"images/786285719.jpg",
+        "image":"images/homepage-hero.webp",
         "address":{"@type":"PostalAddress","streetAddress":"Mansorawor Path","postalCode":"33700","addressLocality":"Pokhara","addressCountry":"NP"},
         "aggregateRating":{"@type":"AggregateRating","ratingValue":"8.8","reviewCount":"78","bestRating":"10"}
       }
